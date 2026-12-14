@@ -1,0 +1,24 @@
+[project]
+name = "budget-tracker-demo"
+version = "0.1.0"
+description = "one core, one interface: a budget tracker for Tech901 Code 1.0 capstone kickoff"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi[standard]>=0.165.2",
+    "ipython>=9.19.1",
+    "streamlit>=1.68.0",
+    "toga>=0.5.7",
+]
+
+[dependency-group]
+dev = [
+    "pytest>9.2.0",
+]
+extras = [
+    pygames>=2.6.1",
+]
+
+[tool.pytest.ini_options]
+
+pythonpath = ["."]
